@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مركز المحترفين لتعليم قيادة السيارات</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Tahoma', sans-serif;
+      background-color: #2f3e46;
+      color: #d9f0f7;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #2a9d8f;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+    .logo {
+      position: absolute;
+      left: 20px;
+      top: 15px;
+      height: 50px;
+    }
+    header h1 {
+      margin: 0;
+      font-weight: bold;
+      font-size: 26px;
+    }
+    header p {
+      margin: 5px 0 0 0;
+      font-size: 16px;
+      opacity: 0.85;
+    }
+    .hero {
+      background: url('https://i.ibb.co/tpHJcWt/hero.jpg') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #e0fbfc;
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+      margin-bottom: 20px;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background-color: #354f52;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      margin-bottom: 30px;
+    }
+    h2 {
+      color: #90e0ef;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #2a9d8f;
+      padding-bottom: 8px;
+    }
+    .offers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+    .offer {
+      background-color: #52b69a;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+      color: #073b4c;
+      font-weight: 700;
+      font-size: 18px;
+      transition: background-color 0.3s ease;
+    }
+    .offer:hover {
+      background-color: #40916c;
+      color: #d9f0f7;
+    }
+    .offer a {
+      display: inline-block;
+      margin-top: 15px;
+      background-color: #264653;
+      color: #d9f0f7;
+      padding: 10px 18px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+    .offer a:hover {
+      background-color: #1b2e3a;
+    }
+    .features {
+      list-style: none;
+      padding: 0;
+      color: #d9f0f7;
+      font-weight: 600;
+    }
+    .features li {
+      background: url('https://i.ibb.co/jhHQ9gW/check.png') no-repeat right center;
+      background-size: 20px;
+      padding-right: 30px;
+      margin-bottom: 12px;
+      cursor: pointer;
+    }
+    .feature-desc {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+      margin-top: 8px;
+      font-weight: 400;
+      color: #e0fbfc;
+    }
+    .map-container {
+      max-width: 900px;
+      margin: 0 auto 40px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    footer {
+      background-color: #264653;
+      color: #d9f0f7;
+      text-align: center;
+      padding: 18px 15px;
+      font-weight: 600;
+      font-size: 16px;
+    }
+    footer a {
+      color: #90e0ef;
+      text-decoration: none;
+    }
+    .socials a {
+      margin: 0 10px;
+      display: inline-block;
+      font-size: 24px;
+      text-decoration: none;
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+      z-index: 100;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+
+}
+    .whatsapp-float:hover {
+      background-color: #1ebe57;
+    }
+    @media (max-width: 600px) {
+      .hero {
+        font-size: 24px;
+        height: 200px;
+      }
+      .offers {
+        grid-template-columns: 1fr;
+      }
+      .logo {
+        height: 40px;
+        left: 10px;
+        top: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="https://i.ibb.co/zhLRBGDX/logo.png" alt="شعار مركز المحترفين" class="logo">
+  <h1>خليك محترف مع مركز المحترفين</h1>
+  <p>العراق - البصرة - المعقل</p>
+</header>
+
+<div class="hero">
+  🚗 مركز المحترفين لتعليم قيادة السيارات 🚗
+</div>
+
+<section>
+  <h2>عروضنا</h2>
+  <div class="offers">
+    <div class="offer">
+      10 أيام - 200 ألف
+      <a href="https://wa.me/9647724111130?text=أرغب%20بالاشتراك%20في%20عرض%2010%20أيام%20بسعر%20200%20ألف" target="_blank" rel="noopener">احجز الآن</a>
+    </div>
+    <div class="offer">
+      15 يوم - 300 ألف
+      <a href="https://wa.me/9647724111130?text=أرغب%20بالاشتراك%20في%20عرض%2015%20يوم%20بسعر%20300%20ألف" target="_blank" rel="noopener">احجز الآن</a>
+    </div>
+    <div class="offer">
+      مدة مفتوحة - 400 ألف
+      <a href="https://wa.me/9647724111130?text=أرغب%20بالاشتراك%20في%20العرض%20المفتوح%20بسعر%20400%20ألف" target="_blank" rel="noopener">احجز الآن</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>مميزات المكتب</h2>
+  <ul class="features">
+    <li>
+      مدربون ذو خبرة عالية
+      <div class="feature-desc">مدربونا حاصلون على شهادات دولية وخبرة سنوات في تعليم القيادة.</div>
+    </li>
+    <li>
+      سيارات مجهزة بالكامل للتدريب
+      <div class="feature-desc">السيارات لدينا حديثة ومجهزة بكافة وسائل الأمان لتدريب عملي آمن.</div>
+    </li>
+    <li>
+      العروض شاملة التوصيل داخل مركز البصرة
+      <div class="feature-desc">نقدم خدمة التوصيل للمتدربين من وإلى مواقعهم داخل البصرة مجاناً.</div>
+    </li>
+    <li>
+      جلسات نظرية وعملية متكاملة
+      <div class="feature-desc">جلسات تعليمية متكاملة تساعدك على اجتياز الاختبارات بنجاح.</div>
+    </li>
+  </ul>
+</section>
+
+<section>
+  <h2>حسابات المكتب</h2>
+  <div class="socials">
+    <a href="https://wa.me/9647724111130" target="_blank" rel="noopener">واتساب</a>
+    <a href="https://www.instagram.com/al.muhtarifin" target="_blank" rel="noopener">انستقرام</a>
+    <span>🌐 الموقع: العراق - البصرة - المعقل</span>
+  </div>
+</section>
+
+<section class="map-container">
+  <h2>موقعنا</h2>
+  <iframe
+    src="https://www.google.com/maps?q=30.558280,47.779201&hl=ar&z=18&output=embed"
+    width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<footer>
+  <p>📍 العراق - البصرة - المعقل</p>
+  <p>📞 07724111130</p>
+  <p><a href="https://www.instagram.com/al.muhtarifin" target="_blank" rel="noopener">انستقرام</a></p>
+</footer>
+
+<a href="https://wa.me/9647724111130" target="_blank" rel="noopener" class="whatsapp-float" aria-label="واتساب">🟢</a>
+
+<script>
+document.querySelectorAll('.features li').forEach(item => {
+  item.addEventListener('click', () => {
+    const desc = item.querySelector('.feature-desc');
+    if(desc.style.maxHeight){
+      desc.style.maxHeight = null; // إخفاء
+    } else {
+      desc.style.maxHeight = desc.scrollHeight + "px"; // فتح بسلاسة
+    }
+  });
+});
+</script>
+
+</body>
+</html>
